@@ -1,0 +1,5 @@
+# Runtime dependencies for Dhan Breakout Terminal.
+# The dhanhq SDK is only required for LIVE order execution; paper mode
+# works without it (the app degrades gracefully).
+requests>=2.28
+dhanhq>=2.0
