@@ -7,6 +7,7 @@ REM Note: some antivirus products flag unsigned PyInstaller onefile
 REM binaries. If Windows Defender complains, add an exclusion or
 REM build with --onedir instead of --onefile.
 REM ---------------------------------------------------------------
+cd /d "%~dp0"
 
 where python >nul 2>nul || (echo Python not found on PATH. Install Python 3.10+ from python.org and re-run. & exit /b 1)
 

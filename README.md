@@ -10,16 +10,17 @@ Dhan index-options first-candle breakout terminal (tkinter) — paper and live m
 All times evaluated in IST. Market data stays within Dhan's documented rate limits
 (1 req/s marketfeed, 1 req/3s option chain).
 
-## Build (standalone executable)
+## Build (standalone Windows executable)
 
-**Automatic:** every push builds `DhanBreakoutTerminal.exe` via GitHub Actions — grab it from
-*Actions → Build App → (latest run) → Artifacts*.
+Install Python 3.10+ from [python.org](https://www.python.org/downloads/) (tick *Add to PATH* during
+install — this is needed only **once**, to build), then double-click **`build_windows.bat`**.
 
-**Local (Windows):** install Python 3.10+ from python.org, then double-click `build_windows.bat`.
-The exe lands in `dist\DhanBreakoutTerminal.exe`. No Python is needed to run the built exe.
+The script installs dependencies, runs the 16 regression tests, and produces
+**`dist\DhanBreakoutTerminal.exe`** — a single standalone file that runs on any Windows PC
+without Python installed.
 
 > Some antivirus products flag unsigned PyInstaller binaries. If Defender complains, add an
-> exclusion — or build with `--onedir` instead of `--onefile`.
+> exclusion — or change `--onefile` to `--onedir` in `build_windows.bat`.
 
 ## Run from source
 
